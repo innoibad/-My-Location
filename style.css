@@ -1,0 +1,137 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+}
+
+/* Glass Container */
+.container {
+  width:100%;
+  max-width:418px;
+  padding:25px;
+  border-radius:22px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 40px rgba(0,0,0,0.35);
+  text-align:center;
+
+  animation: floatIn 1.2s ease-out,
+             float 4s ease-in-out infinite;
+}
+
+@keyframes floatIn{
+  from{
+    opacity:0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to{
+    opacity:1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes float{
+  0%,100%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-10px);
+  }
+}
+
+.subtitle{
+  font-size:14px;
+  opacity:0.8;
+  margin-bottom:20px;
+}
+
+/* Content */
+.content{
+  margin-bottom:20px;
+  animation: slideUp 0.8s ease;
+}
+
+@keyframes slideUp{
+  from{
+    opacity:0;
+    transform: translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+
+.hidden{
+  display:none;
+}
+
+.content img{
+  width:110px;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+.info{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  font-size:13px;
+}
+.infoContainer{
+  width:100%;
+  max-width:418px;
+  padding:25px;
+  border-radius:22px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 40px rgba(0,0,0,0.35);
+  text-align:center;
+}
+.info span{
+  display:block;
+  opacity:0.7;
+  font-size:11px;
+}
+
+/* Button */
+.action-btn{
+  width:50%;
+  padding:14px;
+  border:none;
+  border-radius:24px;
+  background:#00ffd5;
+  color:#000;
+  font-weight:600;
+  font-size:15px;
+  cursor:pointer;
+  margin-bottom:12px;
+  transition:0.3s;
+}
+
+.action-btn:hover{
+  transform: scale(1.05);
+}
+
+/* Bottom Text */
+.hint-text{
+  font-size:12px;
+  opacity:0.6;
+  letter-spacing:0.4px;
+  animation: fade 2.5s infinite;
+}
+
+@keyframes fade{
+  0%,100%{ opacity:0.4 }
+  50%{ opacity:0.8 }
+}
